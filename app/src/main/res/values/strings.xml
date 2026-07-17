@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">دستیار صوتی</string>
+    <string name="tap_to_speak">بزن و صحبت کن</string>
+    <string name="listening">در حال گوش دادن...</string>
+    <string name="thinking">در حال فکر کردن...</string>
+    <string name="error">خطا رخ داد.</string>
+</resources>
